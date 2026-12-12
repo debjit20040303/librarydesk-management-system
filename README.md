@@ -2,7 +2,7 @@
 
 An independent, AI-assisted learning project for managing a small library's book collection, registered readers, book loans and returns. It is not an e-commerce application. Sample records are fictional; catalog codes beginning DEMO are placeholders, not real ISBNs.
 
-## Features
+## Features 
 - Responsive overview of titles, copies, members, active loans and overdue loans.
 - Book catalog and member CRUD, search and genre filtering.
 - Issue a book for 1–60 days and record a return; keep historical loan records.
