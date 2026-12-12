@@ -1,2 +1,4 @@
-*.sql linguist-language=SQL linguist-detectable
-frontend/styles.css linguist-language=CSS linguist-detectable -linguist-generated -linguist-vendored
+*.html linguist-language=HTML linguist-detectable=true
+*.css linguist-language=CSS linguist-detectable=true linguist-generated=false linguist-vendored=false
+*.js linguist-language=JavaScript linguist-detectable=true
+*.sql linguist-language=SQL linguist-detectable=true linguist-generated=false linguist-vendored=false
