@@ -1,0 +1,2 @@
+*.sql linguist-language=SQL linguist-detectable
+frontend/styles.css linguist-language=CSS linguist-detectable -linguist-generated -linguist-vendored
